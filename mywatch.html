@@ -2,6 +2,18 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <script>
+  (function () {
+    if (!location.hostname.endsWith('github.io')) return;
+    var path = location.pathname;
+    if (path.endsWith('.html')) path = path.replace(/[^/]+\.html$/i, '');
+    else if (!path.endsWith('/')) path += '/';
+    if (!path.endsWith('/')) path += '/';
+    var b = document.createElement('base');
+    b.href = path;
+    document.head.insertBefore(b, document.head.firstChild);
+  })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Watch — купи-продай часы · Пальваль Максим</title>
   <link rel="stylesheet" href="css/style.css">
@@ -10,7 +22,7 @@
 <body class="case-study-page case-study-page--mywatch">
   <header class="mw-top">
     <div class="mw-top__inner">
-      <a class="mw-top__back" href="main.html">← Портфолио</a>
+      <a class="mw-top__back" href="index.html">← Портфолио</a>
       <span class="mw-top__label">B2C/C2C · Marketplace · iOS</span>
     </div>
   </header>

@@ -2,6 +2,18 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <script>
+  (function () {
+    if (!location.hostname.endsWith('github.io')) return;
+    var path = location.pathname;
+    if (path.endsWith('.html')) path = path.replace(/[^/]+\.html$/i, '');
+    else if (!path.endsWith('/')) path += '/';
+    if (!path.endsWith('/')) path += '/';
+    var b = document.createElement('base');
+    b.href = path;
+    document.head.insertBefore(b, document.head.firstChild);
+  })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Пальваль Максим — продуктовый дизайнер</title>
   <link rel="stylesheet" href="css/style.css">
