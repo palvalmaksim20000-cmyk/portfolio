@@ -1,0 +1,612 @@
+/* My Watch — кейс (контент из PDF, приглушённый светлый фон) */
+
+:root {
+  --mw-bg: #f4f3f0;
+  --mw-surface: #ffffff;
+  --mw-text: #111111;
+  --mw-text-muted: rgba(17, 17, 17, 0.62);
+  --mw-text-soft: rgba(17, 17, 17, 0.45);
+  --mw-border: rgba(17, 17, 17, 0.08);
+  --mw-app-bg: #ebebeb;
+  --mw-card-radius: 24px;
+  --mw-btn-radius: 999px;
+  --mw-green: #2db84a;
+  --mw-blue: #2f80ed;
+  --mw-dark: #1a1a1e;
+  --mw-max: 1120px;
+  --mw-phone-w: 280px;
+}
+
+.case-study-page {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--mw-bg);
+  color: var(--mw-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.case-study-page .page-bg {
+  display: none;
+}
+
+/* ——— Шапка ——— */
+
+.mw-top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(244, 243, 240, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--mw-border);
+}
+
+.mw-top__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: var(--mw-max);
+  margin: 0 auto;
+  padding: 14px 32px;
+}
+
+.mw-top__back {
+  font-size: 0.9375rem;
+  color: var(--mw-text-muted);
+  text-decoration: none;
+}
+
+.mw-top__back:hover {
+  color: var(--mw-text);
+}
+
+.mw-top__label {
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--mw-text-soft);
+}
+
+/* ——— Секции ——— */
+
+.mw {
+  max-width: var(--mw-max);
+  margin: 0 auto;
+  padding: 0 32px 64px;
+}
+
+.mw-section {
+  margin-top: 56px;
+}
+
+.mw-section--compact {
+  margin-top: 48px;
+}
+
+.mw-section__eyebrow {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mw-text-soft);
+}
+
+.mw-section__title {
+  margin: 0 0 16px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.mw-section__lead {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--mw-text-muted);
+}
+
+.mw-section__text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--mw-text-muted);
+}
+
+.mw-section__text + .mw-section__text {
+  margin-top: 14px;
+}
+
+/* ——— Hero ——— */
+
+.mw-hero {
+  padding-top: 40px;
+  padding-bottom: 8px;
+}
+
+.mw-hero__title {
+  margin: 0 0 12px;
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.mw-hero__tags {
+  margin: 0 0 20px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--mw-text-soft);
+}
+
+.mw-hero__intro {
+  margin: 0 0 40px;
+  max-width: 58ch;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--mw-text-muted);
+}
+
+.mw-hero__phones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+}
+
+/* ——— Телефон-обёртка ——— */
+
+.mw-device {
+  width: var(--mw-phone-w);
+  flex-shrink: 0;
+}
+
+.mw-device__shell {
+  overflow: hidden;
+  border-radius: 36px;
+  background: var(--mw-app-bg);
+  box-shadow:
+    0 24px 48px rgba(0, 0, 0, 0.12),
+    0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.mw-device__shell img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mw-device__caption {
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--mw-text-soft);
+  text-align: center;
+}
+
+/* ——— Блоки текста на карточках ——— */
+
+.mw-panel {
+  padding: 32px 36px;
+  border-radius: 16px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.04);
+}
+
+.mw-panel--dark {
+  color: #fff;
+  background: var(--mw-dark);
+  border-color: transparent;
+}
+
+.mw-panel--dark .mw-section__text,
+.mw-panel--dark .mw-section__lead {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* ——— Дизайн-система (Figma) ——— */
+
+.mw-ds {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 32px;
+  border-radius: 16px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.04);
+}
+
+.mw-ds__text {
+  flex: 1 1 280px;
+  margin: 0;
+  max-width: 52ch;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--mw-text-muted);
+}
+
+.mw-ds__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 12px 22px;
+  border-radius: var(--mw-btn-radius);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background: var(--mw-text);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.mw-ds__link:hover {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+/* ——— Этапы ——— */
+
+.mw-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+  list-style: none;
+  padding: 0;
+}
+
+.mw-step {
+  padding: 24px 20px;
+  border-radius: 14px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+}
+
+.mw-step__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--mw-text);
+}
+
+.mw-step__title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* ——— Исследование ——— */
+
+.mw-research-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.mw-quote {
+  margin: 0;
+  padding: 24px;
+  border-radius: 14px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+}
+
+.mw-quote__label {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mw-text-soft);
+}
+
+.mw-quote p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--mw-text-muted);
+}
+
+.mw-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.mw-stat {
+  padding: 22px 20px;
+  border-radius: 14px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  text-align: center;
+}
+
+.mw-stat__value {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--mw-text);
+}
+
+.mw-stat__text {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--mw-text-muted);
+}
+
+/* ——— Решения ——— */
+
+.mw-solutions {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.mw-solution {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 28px 32px;
+  border-radius: 16px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+}
+
+.mw-solution:nth-child(even) {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+}
+
+.mw-solution:nth-child(even) .mw-solution__visual {
+  order: -1;
+}
+
+.mw-solution__title {
+  margin: 0 0 10px;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.mw-solution__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--mw-text-muted);
+}
+
+.mw-solution__visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.mw-solution__visual .mw-device {
+  width: min(var(--mw-phone-w), 100%);
+  max-width: 100%;
+  margin: 0;
+}
+
+.mw-solution__visual .mw-device__shell img {
+  margin: 0 auto;
+}
+
+/* ——— Компактный блок экранов ——— */
+
+.mw-screens-box {
+  margin-top: 24px;
+  padding: 28px 20px 20px;
+  border-radius: 16px;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.mw-screens-box__phones {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 0;
+  max-width: 100%;
+  min-height: 0;
+}
+
+.mw-screens-box__phone {
+  flex: 0 0 clamp(140px, 22vw, 200px);
+  margin-left: clamp(-48px, -6vw, -28px);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--mw-app-bg);
+  box-shadow:
+    0 16px 36px rgba(0, 0, 0, 0.14),
+    0 0 0 1px rgba(0, 0, 0, 0.05);
+  transition: transform 0.35s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.mw-screens-box__phone:first-child {
+  margin-left: 0;
+}
+
+.mw-screens-box__phone--1 {
+  transform: rotate(-4deg) translateY(6px);
+  z-index: 1;
+}
+
+.mw-screens-box__phone--2 {
+  transform: rotate(-1deg) translateY(-4px);
+  z-index: 2;
+}
+
+.mw-screens-box__phone--3 {
+  transform: rotate(2deg) translateY(2px);
+  z-index: 3;
+}
+
+.mw-screens-box__phone--4 {
+  transform: rotate(5deg) translateY(-6px);
+  z-index: 4;
+}
+
+.mw-screens-box__phone img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  height: auto;
+  object-fit: cover;
+  object-position: top center;
+  vertical-align: middle;
+}
+
+.mw-screens-box:hover .mw-screens-box__phone--1 {
+  transform: rotate(-4deg) translateY(2px) scale(1.02);
+}
+
+.mw-screens-box:hover .mw-screens-box__phone--2 {
+  transform: rotate(-1deg) translateY(-8px) scale(1.03);
+}
+
+.mw-screens-box:hover .mw-screens-box__phone--3 {
+  transform: rotate(2deg) translateY(-2px) scale(1.03);
+}
+
+.mw-screens-box:hover .mw-screens-box__phone--4 {
+  transform: rotate(5deg) translateY(-10px) scale(1.02);
+}
+
+/* ——— CTA ——— */
+
+.mw-cta {
+  margin-top: 56px;
+  padding: 40px 32px;
+  border-radius: 16px;
+  text-align: center;
+  background: var(--mw-surface);
+  border: 1px solid var(--mw-border);
+}
+
+.mw-cta__title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.mw-cta__text {
+  margin: 0;
+  color: var(--mw-text-muted);
+}
+
+/* ——— Подвал Telegram (на светлом фоне) ——— */
+
+.case-study-page .page-footer {
+  margin-top: 0;
+  padding-bottom: 56px;
+  background: transparent;
+}
+
+/* ——— Адаптив ——— */
+
+@media (max-width: 960px) {
+  .mw-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mw-solution,
+  .mw-solution:nth-child(even) {
+    grid-template-columns: 1fr;
+    justify-items: stretch;
+  }
+
+  .mw-solution:nth-child(even) .mw-solution__visual {
+    order: 0;
+  }
+
+  .mw-solution__body {
+    width: 100%;
+    justify-self: stretch;
+  }
+
+  .mw-solution__visual {
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .mw-solution__visual .mw-device {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .mw-ds {
+    flex-direction: column;
+  }
+
+}
+
+@media (max-width: 640px) {
+  .mw,
+  .mw-top__inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .mw-steps,
+  .mw-research-grid,
+  .mw-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .mw-screens-box {
+    padding: 20px 12px 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .mw-screens-box__phones {
+    justify-content: flex-start;
+    width: max-content;
+    padding: 0 8px 4px;
+  }
+
+  .mw-screens-box__phone {
+    flex: 0 0 160px;
+    margin-left: -32px;
+  }
+
+  .mw-screens-box__phone:first-child {
+    margin-left: 0;
+  }
+
+  .mw-panel {
+    padding: 24px 20px;
+  }
+
+  .mw-solution {
+    padding: 24px 20px;
+  }
+
+  .mw-solution__visual .mw-device {
+    width: min(260px, 100%);
+  }
+}

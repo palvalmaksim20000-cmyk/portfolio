@@ -1,0 +1,60 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / редактор
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# Логи и временные файлы
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Node.js (если появятся зависимости)
+node_modules/
+scripts/pdfjs/
+my watch/pdf-text.json
+my watch/pages/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Сборка и кэш
+dist/
+build/
+out/
+.parcel-cache/
+.vite/
+.turbo/
+.next/
+.nuxt/
+
+# Тесты и покрытие
+coverage/
+.nyc_output/
+
+# Прочее
+*.local
+
+# Локальные архивы и документы (не публиковать в репозитории)
+*.zip
+*.docx

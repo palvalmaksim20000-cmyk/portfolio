@@ -1,0 +1,709 @@
+/* EcoFlight — кейс (приглушённый светлый фон, акценты сдержанные) */
+
+:root {
+  --ef-bg: #e8f1f9;
+  --ef-bg-warm: #f9f5e8;
+  --ef-frame-blue: #3d4f63;
+  --ef-surface: #ffffff;
+  --ef-text: #141820;
+  --ef-text-muted: rgba(20, 24, 32, 0.62);
+  --ef-text-soft: rgba(20, 24, 32, 0.42);
+  --ef-border: rgba(20, 24, 32, 0.08);
+  --ef-accent: rgba(230, 99, 40, 0.55);
+  --ef-accent-soft: rgba(230, 99, 40, 0.12);
+  --ef-navy: #1a2438;
+  --ef-max: 1120px;
+}
+
+.case-study-page--ecoflight {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(135deg, #dceaf7 0%, #e8f0f8 28%, #f2efe6 62%, #faf4e4 100%);
+  background-attachment: fixed;
+  color: var(--ef-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.case-study-page--ecoflight .page-bg {
+  display: none;
+}
+
+/* ——— Шапка ——— */
+
+.ef-top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(232, 240, 248, 0.88);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--ef-border);
+}
+
+.ef-top__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: var(--ef-max);
+  margin: 0 auto;
+  padding: 14px 32px;
+}
+
+.ef-top__back {
+  font-size: 0.9375rem;
+  color: var(--ef-text-muted);
+  text-decoration: none;
+}
+
+.ef-top__back:hover {
+  color: var(--ef-text);
+}
+
+.ef-top__label {
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--ef-text-soft);
+}
+
+/* ——— Контейнер ——— */
+
+.ef {
+  max-width: var(--ef-max);
+  margin: 0 auto;
+  padding: 0 32px 64px;
+}
+
+.ef-section {
+  margin-top: 56px;
+}
+
+.ef-section--split {
+  margin-top: 52px;
+}
+
+.ef-section__eyebrow {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ef-text-soft);
+}
+
+.ef-section__title {
+  margin: 0 0 16px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.ef-section__lead {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ef-text-muted);
+}
+
+.ef-section__text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ef-text-muted);
+}
+
+.ef-section__text + .ef-section__text {
+  margin-top: 14px;
+}
+
+/* ——— Hero ——— */
+
+.ef-hero {
+  padding-top: 40px;
+}
+
+.ef-hero__title {
+  margin: 0 0 12px;
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.ef-hero__tags {
+  margin: 0 0 20px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: var(--ef-text-soft);
+}
+
+.ef-hero__intro {
+  margin: 0 0 36px;
+  max-width: 58ch;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--ef-text-muted);
+}
+
+.ef-hero__screens {
+  display: flex;
+  justify-content: center;
+}
+
+.ef-screen__frame {
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--ef-navy);
+  border: 1px solid var(--ef-border);
+  box-shadow: 0 16px 40px rgba(20, 24, 32, 0.08);
+}
+
+.ef-screen__frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ef-screen__caption {
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  color: var(--ef-text-soft);
+  text-align: center;
+}
+
+/* ——— Панели ——— */
+
+.ef-panel {
+  padding: 32px 36px;
+  border-radius: 16px;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+  box-shadow: 0 6px 24px rgba(20, 24, 32, 0.04);
+}
+
+.ef-panel--muted {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+/* ——— Дизайн-система (Figma) ——— */
+
+.ef-ds {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 32px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff 0%, #f4f8fc 100%);
+  border: 1px solid var(--ef-border);
+  box-shadow: 0 8px 28px rgba(20, 24, 32, 0.06);
+}
+
+.ef-ds__text {
+  flex: 1 1 280px;
+  margin: 0;
+  max-width: 52ch;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ef-text-muted);
+}
+
+.ef-ds__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background: var(--ef-navy);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.ef-ds__link:hover {
+  background: #243352;
+  transform: translateY(-1px);
+}
+
+/* ——— Задача: отдельные блоки ——— */
+
+.ef-task-goals {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ef-task-goal {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+  box-shadow: 0 4px 18px rgba(20, 24, 32, 0.04);
+}
+
+.ef-task-goal__num {
+  flex-shrink: 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ef-text-soft);
+}
+
+.ef-task-goal__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ef-text-muted);
+}
+
+.ef-task-goal__text strong {
+  font-weight: 600;
+  color: var(--ef-text);
+}
+
+.ef-task-role {
+  margin: 20px 0 0;
+  font-size: 0.9375rem;
+  color: var(--ef-text-soft);
+}
+
+/* ——— Сплит: застройщики / аэропорты ——— */
+
+.ef-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.ef-split__col {
+  padding: 28px 24px 24px;
+  border-radius: 16px;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+}
+
+.ef-split__label {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ef-text-soft);
+}
+
+.ef-split__text {
+  margin: 0 0 20px;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ef-text-muted);
+}
+
+.ef-split__shots {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ef-split__shot {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid var(--ef-border);
+  box-shadow: 0 8px 24px rgba(20, 24, 32, 0.06);
+}
+
+.ef-split__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ef-split__shot--secondary {
+  opacity: 0.96;
+}
+
+.ef-split__phone img,
+.ef-split__desktop img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--ef-border);
+}
+
+.ef-split__duo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ef-split__phone {
+  max-width: 220px;
+  margin: 0 auto;
+}
+
+.ef-split__desktop {
+  margin: 0;
+}
+
+/* ——— Этапы ——— */
+
+.ef-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+  list-style: none;
+  padding: 0;
+}
+
+.ef-step {
+  padding: 24px 20px;
+  border-radius: 14px;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+}
+
+.ef-step__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 14px;
+  border-radius: 50%;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--ef-navy);
+}
+
+.ef-step__title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* ——— Контекст ——— */
+
+.ef-context-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.ef-quote {
+  margin: 0;
+  padding: 24px;
+  border-radius: 14px;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+}
+
+.ef-quote__label {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ef-text-soft);
+}
+
+.ef-quote p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ef-text-muted);
+}
+
+.ef-wide {
+  margin: 28px 0 0;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--ef-border);
+  background: var(--ef-surface);
+}
+
+.ef-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ——— Карусель — изучение контекста (синий фрейм + кроссфейд) ——— */
+
+.ef-carousel-frame {
+  margin: 28px auto 0;
+  max-width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  background: var(--ef-frame-blue);
+}
+
+.ef-carousel {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 16 / 9.5;
+  max-height: 520px;
+  overflow: hidden;
+}
+
+.ef-carousel__slide {
+  grid-area: 1 / 1;
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  animation: ef-carousel-crossfade 20s ease-in-out infinite;
+  will-change: opacity;
+}
+
+.ef-carousel__slide:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.ef-carousel__slide:nth-child(2) {
+  animation-delay: -15s;
+}
+
+.ef-carousel__slide:nth-child(3) {
+  animation-delay: -10s;
+}
+
+.ef-carousel__slide:nth-child(4) {
+  animation-delay: -5s;
+}
+
+@keyframes ef-carousel-crossfade {
+  0% {
+    opacity: 0;
+  }
+
+  4% {
+    opacity: 1;
+  }
+
+  21% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ——— Гипотезы ——— */
+
+.ef-hypotheses {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.ef-hypothesis {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 28px;
+  align-items: center;
+  padding: 28px 32px;
+  border-radius: 16px;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+}
+
+.ef-hypothesis:nth-child(even) .ef-hypothesis__visual {
+  order: -1;
+}
+
+.ef-hypothesis__title {
+  margin: 0 0 6px;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.ef-hypothesis__status {
+  margin: 0 0 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ef-accent);
+}
+
+.ef-hypothesis__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--ef-text-muted);
+}
+
+.ef-hypothesis__visual {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--ef-border);
+}
+
+.ef-hypothesis__visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ——— Решения ——— */
+
+.ef-solutions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.ef-solution {
+  padding: 22px 24px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid var(--ef-border);
+}
+
+.ef-solution__title {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.ef-solution__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ef-text-muted);
+}
+
+/* ——— CTA ——— */
+
+.ef-cta {
+  margin-top: 56px;
+  padding: 40px 32px;
+  border-radius: 16px;
+  text-align: center;
+  background: var(--ef-surface);
+  border: 1px solid var(--ef-border);
+}
+
+.ef-cta__title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.ef-cta__text {
+  margin: 0;
+  color: var(--ef-text-muted);
+}
+
+.case-study-page--ecoflight .page-footer {
+  margin-top: 0;
+  padding-bottom: 56px;
+  background: transparent;
+}
+
+/* ——— Адаптив ——— */
+
+@media (max-width: 960px) {
+  .ef-split,
+  .ef-context-grid,
+  .ef-solutions,
+  .ef-task-goals {
+    grid-template-columns: 1fr;
+  }
+
+  .ef-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ef-hypothesis,
+  .ef-hypothesis:nth-child(even) .ef-hypothesis__visual {
+    grid-template-columns: 1fr;
+    order: 0;
+  }
+
+  .ef-hypothesis:nth-child(even) .ef-hypothesis__visual {
+    order: 0;
+  }
+
+  .ef-ds {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .ef,
+  .ef-top__inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .ef-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .ef-panel {
+    padding: 24px 20px;
+  }
+
+  .ef-hypothesis {
+    padding: 24px 20px;
+  }
+
+  .ef-carousel {
+    aspect-ratio: 4 / 3;
+    max-height: none;
+  }
+
+  .ef-carousel-frame {
+    padding: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ef-carousel__slide {
+    animation: none;
+    opacity: 0;
+  }
+
+  .ef-carousel {
+    min-height: 240px;
+  }
+
+  .ef-carousel__slide:first-child {
+    opacity: 1;
+  }
+
+  .ef-carousel__slide:not(:first-child) {
+    display: none;
+  }
+}

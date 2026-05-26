@@ -1,0 +1,468 @@
+/* ===================================================================
+   Armed — case study stylesheet
+   Стилистически отличается от других кейсов:
+   - Светлая бумажная подложка (#f4f1ec) вместо белого
+   - Карточки с боковой цветной полосой вместо рамки
+   - Дизайн-решения: текст + скриншот в двухколоночной сетке
+   =================================================================== */
+
+/* Сбросить белый фон страниц других кейсов; здесь он не нужен */
+.case-study-page--armed {
+  background: transparent;
+}
+
+/* ——— Шапка ——— */
+
+.ar-top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(20, 18, 24, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.ar-top__inner {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 32px;
+}
+
+.ar-top__back {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: color 0.18s ease;
+}
+
+.ar-top__back:hover {
+  color: #f0a060;
+}
+
+.ar-top__label {
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  color: #f0a060;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ——— Обёртка контента ——— */
+
+.ar {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 32px 80px;
+}
+
+/* ——— Секции ——— */
+
+.ar-section {
+  margin-top: 72px;
+}
+
+.ar-section__eyebrow {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f0a060;
+  margin: 0 0 14px;
+  padding: 4px 10px;
+  background: rgba(240, 160, 96, 0.12);
+  border-radius: 4px;
+}
+
+.ar-section__title {
+  margin: 0 0 24px;
+  font-size: clamp(1.25rem, 2.5vw, 1.875rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: #14121a;
+}
+
+.ar-section__lead {
+  max-width: 60ch;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #44424e;
+  margin: 0 0 28px;
+}
+
+/* ——— Hero ——— */
+
+.ar-hero {
+  padding: 72px 0 0;
+  text-align: center;
+}
+
+.ar-hero__eyebrow {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f0a060;
+  margin: 0 0 12px;
+  padding: 5px 12px;
+  background: rgba(240, 160, 96, 0.13);
+  border-radius: 4px;
+}
+
+.ar-hero__title {
+  margin: 0 auto 16px;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  color: #14121a;
+}
+
+.ar-hero__lead {
+  max-width: 56ch;
+  margin: 0 auto 48px;
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: #44424e;
+}
+
+.ar-hero__screen {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow:
+    0 2px 0 1px rgba(255, 255, 255, 0.9) inset,
+    0 32px 80px rgba(20, 18, 24, 0.18);
+  background: #e8e5e0;
+}
+
+.ar-hero__screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ——— Панели текста ——— */
+
+.ar-panel {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(20, 18, 24, 0.09);
+  border-radius: 12px;
+  padding: 28px 32px;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #2a2833;
+}
+
+.ar-panel p {
+  margin: 0 0 14px;
+}
+
+.ar-panel p:last-child {
+  margin-bottom: 0;
+}
+
+/* ——— Дизайн-система (Figma) ——— */
+
+.ar-ds {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 32px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(20, 18, 24, 0.1);
+  box-shadow: 0 10px 36px rgba(20, 18, 24, 0.06);
+}
+
+.ar-ds__text {
+  flex: 1 1 280px;
+  margin: 0;
+  max-width: 52ch;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #44424e;
+}
+
+.ar-ds__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #14121a;
+  text-decoration: none;
+  background: #f0a060;
+  transition: background 0.15s ease, transform 0.15s ease, color 0.15s ease;
+}
+
+.ar-ds__link:hover {
+  background: #f5b078;
+  transform: translateY(-1px);
+}
+
+/* Акцентная панель — рефлексия */
+.ar-panel--accent {
+  background: rgba(20, 18, 24, 0.04);
+  border-left: 4px solid #f0a060;
+}
+
+/* ——— Цели / задачи (список) ——— */
+
+.ar-goals {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ar-goals li {
+  padding: 16px 20px 16px 56px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(20, 18, 24, 0.08);
+  border-radius: 10px;
+  font-size: 0.9875rem;
+  line-height: 1.55;
+  color: #2a2833;
+  position: relative;
+  counter-increment: ar-goal;
+}
+
+.ar-goals {
+  counter-reset: ar-goal;
+}
+
+.ar-goals li::before {
+  content: counter(ar-goal, decimal-leading-zero);
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #f0a060;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ——— Карточки: проблемы и решения ——— */
+
+.ar-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.ar-grid--issues {
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+}
+
+.ar-card {
+  border-radius: 12px;
+  padding: 20px 24px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(20, 18, 24, 0.08);
+}
+
+.ar-card h3 {
+  margin: 0 0 10px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #14121a;
+}
+
+.ar-card p {
+  margin: 0;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: #44424e;
+}
+
+/* Боковая полоса карточек проблем — тот же оранжевый акцент, что и в остальном кейсе */
+.ar-card--problem {
+  border-left: 4px solid rgba(240, 160, 96, 0.85);
+}
+
+.ar-card--problem h3 {
+  color: #c06020;
+}
+
+/* ——— Дизайн-решения со скриншотами ——— */
+
+.ar-solutions {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ar-solution {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 28px;
+  align-items: center;
+  padding: 28px 32px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(20, 18, 24, 0.08);
+  border-left: 4px solid #f0a060;
+}
+
+.ar-solution:nth-child(even) {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+
+.ar-solution:nth-child(even) .ar-solution__visual {
+  order: -1;
+}
+
+.ar-solution__title {
+  margin: 0 0 10px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #14121a;
+}
+
+.ar-solution__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #44424e;
+}
+
+.ar-solution__visual {
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.85) inset,
+    0 12px 36px rgba(20, 18, 24, 0.14);
+  background: #e8e5e0;
+}
+
+.ar-solution__visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ——— Этапы работы ——— */
+
+.ar-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid rgba(20, 18, 24, 0.09);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.ar-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 28px;
+  font-size: 0.9875rem;
+  line-height: 1.55;
+  color: #2a2833;
+  border-bottom: 1px solid rgba(20, 18, 24, 0.07);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.ar-steps li:last-child {
+  border-bottom: none;
+}
+
+.ar-steps li span {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  color: #f0a060;
+  background: rgba(240, 160, 96, 0.13);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  margin-top: 1px;
+}
+
+/* ——— CTA ——— */
+
+.ar-cta {
+  margin-top: 48px;
+  padding: 40px 40px;
+  text-align: center;
+  background: rgba(20, 18, 24, 0.85);
+  border-radius: 16px;
+}
+
+.ar-cta__title {
+  margin: 0 0 10px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.025em;
+}
+
+.ar-cta__text {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+/* ——— Адаптив ——— */
+
+@media (max-width: 700px) {
+  .ar {
+    padding: 0 20px 60px;
+  }
+
+  .ar-top__inner {
+    padding: 14px 20px;
+  }
+
+  .ar-grid--issues {
+    grid-template-columns: 1fr;
+  }
+
+  .ar-solution,
+  .ar-solution:nth-child(even) {
+    grid-template-columns: 1fr;
+    padding: 24px 20px;
+  }
+
+  .ar-solution:nth-child(even) .ar-solution__visual {
+    order: 0;
+  }
+
+  .ar-hero {
+    padding-top: 40px;
+  }
+
+  .ar-panel {
+    padding: 22px 20px;
+  }
+
+  .ar-ds {
+    flex-direction: column;
+  }
+}
